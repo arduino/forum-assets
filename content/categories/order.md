@@ -125,7 +125,6 @@
   - Education
   - Project Hub
   - Groups and Events
-    - Embodied Intelligence & Robotics Developer Contest
   - Bar Sport
   - Jobs and Paid Consultancy
   - Products and Services
@@ -191,6 +190,7 @@
     - Cloud
     - Development
     - E-Textiles and Craft
+    - Embodied Intelligence & Robotics Developer Contest
     - Emergency Response: Covid-19 Projects
     - Emergency Response: Remote Learning
     - Events and Tour
