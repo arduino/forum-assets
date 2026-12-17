@@ -93,6 +93,7 @@
     - UNO R3
     - UNO R4 Minima
     - UNO R4 WiFi
+    - UNO UWB Shield
     - UNO WiFi Rev2
   - VENTUNO Q
   - Retired
