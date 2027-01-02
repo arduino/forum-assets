@@ -1,2 +1,4 @@
 - https://forum.arduino.cc/t/guidelines/5
 - https://forum.arduino.cc/t/about-the-staff-category/2 (private)
+- https://forum.arduino.cc/t/about-user-account-deletion-and-user-content-deletion/627095 (private)
+- https://forum.arduino.cc/t/moderation-procedures/630548 (private)

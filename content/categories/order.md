@@ -153,7 +153,6 @@
   - Русский
   - Scandinavia
 - Staff
-  - Moderation
   - TEST
 - Forum 2005-2010 (read only)
   - General
